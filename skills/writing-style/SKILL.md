@@ -97,6 +97,21 @@ Example:
 - **Do (option 2)**:
   For a long time, my local speech-to-text workflow was built only to transcribe long-form content.
 
+### Eliminating trailing participial clauses
+
+Do not append a comma followed by a verb ending in `-ing` (such as `, shifting`, `, showing`, or `, encouraging`) to express a result at the end of a sentence. These trailing clauses produce an artificial cadence and blur cause and effect. Use a conjunction (`so`, `and`, `which`) or start a second sentence instead.
+
+Example:
+
+- **Don't**:
+  Nginx logs `"-"` as a single token instead of three, shifting the status code into the path field.
+
+- **Do (option 1)**:
+  Nginx logs `"-"` as a single token instead of three. That shifts the status code into the path field.
+
+- **Do (option 2)**:
+  Nginx logs `"-"` as a single token instead of three, so the status code shifts into the path field.
+
 ## Content structure and pacing
 
 ### Choosing between paragraphs and lists
@@ -175,6 +190,7 @@ Before publishing or finalizing content, check that:
 - Bullet lists use hyphens (`-`) and maintain strict grammatical parallelism.
 - Bullet lists have a lead-in sentence rather than starting directly beneath a heading.
 - No em dashes (`—`) or colon bridges are used.
+- No trailing comma `-ing` clauses (such as `, showing...` or `, shifting...`) are used.
 - Punctuation sits outside quotation marks.
 - Filler words (_simply_, _actually_, _typically_, _dive in_, etc.) and rhetorical questions are removed.
 - Connected thoughts are written as paragraphs rather than fragmented bullet points.
