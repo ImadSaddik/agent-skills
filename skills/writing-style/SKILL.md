@@ -112,6 +112,18 @@ Example:
 - **Do (option 2)**:
   Nginx logs `"-"` as a single token instead of three, so the status code shifts into the path field.
 
+### Keeping "that" for clarity
+
+Keep the word `that` after purpose conjunctions (`so that`) and reporting or verification verbs (`assume`, `confirm`, `ensure`, `verify`) instead of dropping it. While omitting `that` (`so missing endpoints return...` or `ensures --apply exits...`) is common in informal writing, keeping `that` makes clauses easier to parse on first read. Keep bare `, so` after a comma when stating a consequence rather than a purpose, and mix in infinitive phrases (`to ...`) or separate sentences if `so that` repeats in consecutive sentences.
+
+Example:
+
+- **Don't**:
+  Expand the static-file rule in Nginx so missing endpoints return a real `404`.
+
+- **Do**:
+  Expand the static-file rule in Nginx so that missing endpoints return a real `404`.
+
 ## Content structure and pacing
 
 ### Choosing between paragraphs and lists
@@ -191,6 +203,7 @@ Before publishing or finalizing content, check that:
 - Bullet lists have a lead-in sentence rather than starting directly beneath a heading.
 - No em dashes (`—`) or colon bridges are used.
 - No trailing comma `-ing` clauses (such as `, showing...` or `, shifting...`) are used.
+- Purpose clauses (`so that`) and verbs like `ensure` or `assume` keep `that` explicit.
 - Punctuation sits outside quotation marks.
 - Filler words (_simply_, _actually_, _typically_, _dive in_, etc.) and rhetorical questions are removed.
 - Connected thoughts are written as paragraphs rather than fragmented bullet points.
